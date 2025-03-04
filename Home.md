@@ -121,7 +121,7 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
 
 # 2. Getting Started
 
-# System Requirements
+## System Requirements
 
 * Python 3.9+
 * Pip (Python package manager)
@@ -129,20 +129,20 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
 * Docker (optional)
 * A modern Web Browser
 
-### Installation
+## Installation
 
-#### Docker Installation
+### Docker Installation
 
 1.  Pull the Docker image: `docker pull ghcr.io/poppopjmp/spiderfoot`
 2.  Run the container: `docker run -d -p 5001:5001 ghcr.io/poppopjmp/spiderfoot`
 
-#### Python Source Installation
+### Python Source Installation
 
 1.  Clone the repository: `git clone https://github.com/poppopjmp/spiderfoot.git`
 2.  Navigate to the directory: `cd spiderfoot`
 3.  Install dependencies: `pip install -r requirements.txt`
 
-#### Virtual Environment Setup
+### Virtual Environment Setup
 
 1.  Create a virtual environment: `python3 -m venv venv`
 2.  Activate the environment:
@@ -150,28 +150,28 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
     * Windows: `venv\Scripts\activate`
 3. Then follow the source install directions.
 
-### Initial Configuration
+## Initial Configuration
 
 * Access the web UI at `http://127.0.0.1:5001`.
 * Configure any required API keys in the configuration section.
 
-### Verification
+## Verification
 
 * Ensure the web UI loads correctly.
 * Run a test scan on a public domain.
 * Use van1shland.io if need a testing environment
 ---
 
-## 3. Basic Usage
+# 3. Basic Usage
 
-### Web UI Overview
+## Web UI Overview
 
 * Dashboard: Scan status, recent activity.
 * Scans: Create, manage, and view scans.
 * Configuration: API keys, settings.
 * About: Version information and documentation.
 
-### Creating a New Scan
+## Creating a New Scan
 
 1.  Click "New Scan."
 2.  Enter a scan name and target.
@@ -180,7 +180,7 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
 5.  Configure options.
 6.  Start the scan.
 
-### Target Types and Examples
+## Target Types and Examples
 
 * Domain Name: `example.com`
 * IP Address: `192.168.1.1`
@@ -191,19 +191,19 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
 * ASN: `AS15169`
 * URL: `https://example.com/page`
 
-### Module Selection and Profiles
+## Module Selection and Profiles
 
 * Select modules based on the target type and objectives.
 * Use pre-defined scan profiles or create custom profiles.
 
-### Scan Configuration Options
+## Scan Configuration Options
 
 * Scan duration.
 * Data storage settings.
 * Proxy configuration.
 * Module-specific settings.
 
-### Viewing Scan Results
+## Viewing Scan Results
 
 * Browse results by category and data type.
 * Visualize data through graphs and charts.
@@ -211,41 +211,41 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
 
 ---
 
-## 4. Module Deep Dive
+# 4. Module Deep Dive
 
 (Detailed documentation for each module, including descriptions, inputs, outputs, and API requirements)
 
 ---
 
-## 5. Advanced Usage
+# 5. Advanced Usage
 
 (CLI, scheduling, custom modules, API integration, etc.)
 
 ---
 
-## 6. Troubleshooting and Maintenance
+# 6. Troubleshooting and Maintenance
 
 (Common issues, debugging, updates, etc.)
 
 ---
 
-## 7. Contributing to SpiderFoot
+# 7. Contributing to SpiderFoot
 
 (Guidelines for reporting bugs, contributing code, etc.)
 
 ---
 
-## 8. Security Considerations
+# 8. Security Considerations
 
 
 ---
 
-## 9. License and Legal Information
+# 9. License and Legal Information
 
 
 
 ---
 
-## 10. Frequently Asked Questions (FAQ)
+# 10. Frequently Asked Questions (FAQ)
 
 (Comprehensive FAQ covering various aspects of SpiderFoot)
