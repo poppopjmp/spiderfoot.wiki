@@ -95,8 +95,8 @@ Welcome to the SpiderFoot Wiki! This comprehensive guide covers everything you n
 
 ---
 
-## 1. Introduction
-# What is SpiderFoot?
+# 1. Introduction
+## What is SpiderFoot?
 
 SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. It automates the process of collecting and analyzing information about targets from a wide range of **public data sources**. Designed for ease of use and extensibility, SpiderFoot is built with Python and provides both a user-friendly web interface and a robust command-line interface.
 
@@ -126,11 +126,11 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
 * SpiderFoot prioritizes **open-source principles**, **extensibility**, and **user-friendliness**. It aims to provide a powerful and accessible OSINT tool for a wide range of users, from security professionals to researchers and investigators. The project is committed to community-driven development and continuous improvement.
 ---
 
-## 2. Getting Started
+# 2. Getting Started
 
-### System Requirements
+# System Requirements
 
-* Python 9.7+
+* Python 3.9+
 * Pip (Python package manager)
 * Git (for source installation)
 * Docker (optional)
