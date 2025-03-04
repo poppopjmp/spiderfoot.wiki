@@ -5,93 +5,93 @@ Welcome to the SpiderFoot Wiki! This comprehensive guide covers everything you n
 ## Table of Contents
 
 1.  **Introduction**
-    * What is SpiderFoot?
-    * Key Features
-    * Use Cases
-    * Project Philosophy
+    * [What is SpiderFoot?](#1-introduction)
+    * [Key Features](#1-introduction)
+    * [Use Cases](#1-introduction)
+    * [Project Philosophy](#1-introduction)
 2.  **Getting Started**
-    * System Requirements
-    * Installation
-        * Docker Installation
-        * Python Source Installation
-        * Virtual Environment Setup
-    * Initial Configuration
-    * Verification
+    * [System Requirements](#2-getting-started)
+    * [Installation](#2-getting-started)
+        * [Docker Installation](#2-getting-started)
+        * [Python Source Installation](#2-getting-started)
+        * [Virtual Environment Setup](#2-getting-started)
+    * [Initial Configuration](#2-getting-started)
+    * [Verification](#2-getting-started)
 3.  **Basic Usage**
-    * Web UI Overview
-    * Creating a New Scan
-    * Target Types and Examples
-    * Module Selection and Profiles
-    * Scan Configuration Options
-    * Viewing Scan Results
+    * [Web UI Overview](#3-basic-usage)
+    * [Creating a New Scan](#3-basic-usage)
+    * [Target Types and Examples](#3-basic-usage)
+    * [Module Selection and Profiles](#3-basic-usage)
+    * [Scan Configuration Options](#3-basic-usage)
+    * [Viewing Scan Results](#3-basic-usage)
 4.  **Module Deep Dive**
-    * Module Architecture
-    * Module Categories (DNS, HTTP, Email, etc.)
-    * Detailed Module Descriptions (Alphabetical)
-        * `sfp_asn`
-        * `sfp_binaryedge`
-        * `sfp_censys`
-        * `sfp_dns`
-        * `sfp_domain`
-        * `sfp_email`
-        * `sfp_exif`
-        * `sfp_hackertarget`
-        * `sfp_hibp`
-        * `sfp_http`
-        * `sfp_ipinfo`
-        * `sfp_leak`
-        * `sfp_pastebin`
-        * `sfp_shodan`
-        * `sfp_threatcrowd`
-        * `sfp_urlscan`
-        * `sfp_virustotal`
-        * ... (All modules listed with descriptions, inputs, outputs, and API requirements) TBC
-    * Module Dependencies and Interoperability
-    * API Key Management and Configuration
+    * [Module Architecture](#4-module-deep-dive)
+    * [Module Categories (DNS, HTTP, Email, etc.)](#4-module-deep-dive)
+    * [Detailed Module Descriptions (Alphabetical)](#4-module-deep-dive)
+        * [`sfp_asn`](modules/sfp_asn.md)
+        * [`sfp_binaryedge`](modules/sfp_binaryedge.md)
+        * [`sfp_censys`](modules/sfp_censys.md)
+        * [`sfp_dns`](modules/sfp_dns.md)
+        * [`sfp_domain`](modules/sfp_domain.md)
+        * [`sfp_email`](modules/sfp_email.md)
+        * [`sfp_exif`](modules/sfp_exif.md)
+        * [`sfp_hackertarget`](modules/sfp_hackertarget.md)
+        * [`sfp_hibp`](modules/sfp_hibp.md)
+        * [`sfp_http`](modules/sfp_http.md)
+        * [`sfp_ipinfo`](modules/sfp_ipinfo.md)
+        * [`sfp_leak`](modules/sfp_leak.md)
+        * [`sfp_pastebin`](modules/sfp_pastebin.md)
+        * [`sfp_shodan`](modules/sfp_shodan.md)
+        * [`sfp_threatcrowd`](modules/sfp_threatcrowd.md)
+        * [`sfp_urlscan`](modules/sfp_urlscan.md)
+        * [`sfp_virustotal`](modules/sfp_virustotal.md)
+        * ... (All modules listed with descriptions, inputs, outputs, and API requirements)
+    * [Module Dependencies and Interoperability](#4-module-deep-dive)
+    * [API Key Management and Configuration](#4-module-deep-dive)
 5.  **Advanced Usage**
-    * Command-Line Interface (CLI)
-        * Running Scans from the CLI
-        * Exporting Results via CLI
-        * Scripting and Automation
-    * Scan Scheduling (Cron, Task Scheduler)
-    * Data Export and Reporting Formats (JSON, CSV, HTML, GEXF)
-    * Custom Module Development
-        * Module Structure and API
-        * Developing New Modules
-        * Testing and Debugging Modules
-    * API Integration (REST API)
-    * Proxy Configuration and Tor Support
-    * Data Correlation and Analysis Techniques
-    * Using the SpiderFoot Listener
+    * [Command-Line Interface (CLI)](#5-advanced-usage)
+        * [Running Scans from the CLI](#5-advanced-usage)
+        * [Exporting Results via CLI](#5-advanced-usage)
+        * [Scripting and Automation](#5-advanced-usage)
+    * [Scan Scheduling (Cron, Task Scheduler)](#5-advanced-usage)
+    * [Data Export and Reporting Formats (JSON, CSV, HTML, GEXF)](#5-advanced-usage)
+    * [Custom Module Development](development/custom_modules.md)
+        * [Module Structure and API](development/module_api.md)
+        * [Developing New Modules](development/developing_modules.md)
+        * [Testing and Debugging Modules](development/testing_modules.md)
+    * [API Integration (REST API)](development/api_integration.md)
+    * [Proxy Configuration and Tor Support](configuration/proxy_tor.md)
+    * [Data Correlation and Analysis Techniques](analysis/data_correlation.md)
+    * [Using the SpiderFoot Listener](features/listener.md)
 6.  **Troubleshooting and Maintenance**
-    * Common Issues and Solutions
-        * API Key Errors
-        * Network Connectivity Problems
-        * Module Failures
-        * Database Issues
-    * Error Messages and Logging
-    * Debugging Tips and Techniques
-    * Database Maintenance and Backups
-    * Updating SpiderFoot
+    * [Common Issues and Solutions](troubleshooting/common_issues.md)
+        * [API Key Errors](troubleshooting/api_errors.md)
+        * [Network Connectivity Problems](troubleshooting/network_issues.md)
+        * [Module Failures](troubleshooting/module_failures.md)
+        * [Database Issues](troubleshooting/database_issues.md)
+    * [Error Messages and Logging](troubleshooting/logging.md)
+    * [Debugging Tips and Techniques](troubleshooting/debugging.md)
+    * [Database Maintenance and Backups](maintenance/database_maintenance.md)
+    * [Updating SpiderFoot](maintenance/updating.md)
 7.  **Contributing to SpiderFoot**
-    * Reporting Bugs and Issues
-    * Submitting Feature Requests
-    * Contributing Code (Pull Requests)
-    * Module Contribution Guidelines
-    * Documentation Improvements
-    * Code of Conduct
+    * [Reporting Bugs and Issues](contributing/reporting_bugs.md)
+    * [Submitting Feature Requests](contributing/feature_requests.md)
+    * [Contributing Code (Pull Requests)](contributing/pull_requests.md)
+    * [Module Contribution Guidelines](contributing/module_guidelines.md)
+    * [Documentation Improvements](contributing/documentation.md)
+    * [Code of Conduct](contributing/code_of_conduct.md)
 8.  **Security Considerations**
-    * Ethical Use of OSINT
-    * Data Privacy and Legal Aspects
-    * Security Best Practices for SpiderFoot
+    * [Ethical Use of OSINT](security/ethical_osint.md)
+    * [Data Privacy and Legal Aspects](security/privacy_legal.md)
+    * [Security Best Practices for SpiderFoot](security/best_practices.md)
 9.  **License and Legal Information**
-    * AGPL-3.0 License Details
-    * Third-Party Libraries and Licenses
+    * [AGPL-3.0 License Details](legal/agpl_license.md)
+    * [Third-Party Libraries and Licenses](legal/third_party_licenses.md)
 10. **Frequently Asked Questions (FAQ)**
-    * Installation FAQs
-    * Usage FAQs
-    * Module FAQs
-    * Troubleshooting FAQs
+    * [Installation FAQs](faq/installation_faq.md)
+    * [Usage FAQs](faq/usage_faq.md)
+    * [Module FAQs](faq/module_faq.md)
+    * [Troubleshooting FAQs](faq/troubleshooting_faq.md)
 
 ---
 
