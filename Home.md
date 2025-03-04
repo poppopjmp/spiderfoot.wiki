@@ -123,7 +123,7 @@ SpiderFoot is a powerful, **open-source intelligence (OSINT) automation tool**. 
 
 ## Project Philosophy
 
-SpiderFoot prioritizes **open-source principles**, **extensibility**, and **user-friendliness**. It aims to provide a powerful and accessible OSINT tool for a wide range of users, from security professionals to researchers and investigators. The project is committed to community-driven development and continuous improvement.
+* SpiderFoot prioritizes **open-source principles**, **extensibility**, and **user-friendliness**. It aims to provide a powerful and accessible OSINT tool for a wide range of users, from security professionals to researchers and investigators. The project is committed to community-driven development and continuous improvement.
 ---
 
 ## 2. Getting Started
