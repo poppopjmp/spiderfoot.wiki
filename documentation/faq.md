@@ -13,14 +13,14 @@ A: Run `python sf.py -M` from the command line to see all available modules.
 A: Use `python sf.py -M <module>` to display help and usage information for a specific module.
 
 **Q: Where do I configure API keys?**  
-A: In the web UI, go to **Settings → Module Settings**. Each module that requires an API key will have a configuration field. See the [Configuration Guide](configuration.md) for more details.
+A: In the web UI, go to **Settings → Module Settings**. Each module that requires an API key will have a configuration field. See the [Configuration Guide](configuration) for more details.
 
 **Q: How do I run a scan from the CLI?**  
 A: Example:  
 `python sf.py -s example.com -t DOMAIN_NAME -m sfp_dnsresolve,sfp_ssl`
 
 **Q: Can I run SpiderFoot in Docker?**  
-A: Yes! See the [Docker Deployment Guide](../docs/docker_deployment.md) for details. Docker is recommended for easy setup and isolation.
+A: Yes! See the [Docker Deployment Guide](../docs/docker_deployment) for details. Docker is recommended for easy setup and isolation.
 
 **Q: How do I update SpiderFoot?**  
 A: Pull the latest code from GitHub and reinstall dependencies as needed. For Docker, pull the latest image and recreate your container.
@@ -61,7 +61,7 @@ A:
 **Q: How do I troubleshoot module errors?**  
 A:  
 - Review the scan log for error messages.
-- Check the [Module Documentation](modules.md) for specific requirements.
+- Check the [Module Documentation](modules) for specific requirements.
 - Update your API keys or try a different target.
 
 **Q: How do I back up my data?**  
@@ -74,7 +74,7 @@ A:
 ## Advanced
 
 **Q: Can I write my own modules?**  
-A: Yes! See the [Developer Guide](developer_guide.md) for instructions and best practices.
+A: Yes! See the [Developer Guide](developer_guide) for instructions and best practices.
 
 **Q: How do I enable debug logging?**  
 A:  
@@ -89,7 +89,7 @@ A:
 
 **Q: Can I automate scans with scripts or CI/CD?**  
 A:  
-- Yes, use the CLI or the [API Reference](api_reference.md) for automation.
+- Yes, use the CLI or the [API Reference](api_reference) for automation.
 
 ---
 

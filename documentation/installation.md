@@ -2,16 +2,26 @@
 
 *Author: poppopjmp*
 
-This guide will walk you through installing SpiderFoot on Linux, macOS, or Windows, as well as deploying with Docker for easy setup and portability.
+This guide will walk you through installing SpiderFoot v5.3.3 on Linux, macOS, or Windows, as well as deploying with Docker for easy setup and portability. The enhanced SpiderFoot includes 277 modules with advanced capabilities for TikTok OSINT, blockchain analytics, performance optimization, and AI-powered analysis.
 
 ---
 
 ## Requirements
 
-- Python 3.7 or higher (recommended: latest stable)
-- pip (Python package manager)
-- Git (for cloning the repository)
-- (Optional) Docker and Docker Compose for containerized deployments
+- **Python 3.8 or higher** (recommended: Python 3.11+)
+- **pip** (Python package manager)
+- **Git** (for cloning the repository)
+- **Memory**: Minimum 2GB RAM (4GB+ recommended for enhanced features)
+- **Disk Space**: Minimum 2GB (additional space for caching and databases)
+- **(Optional)** Docker and Docker Compose for containerized deployments
+
+### Enhanced Features Requirements
+
+For full functionality of enhanced modules:
+
+- **API Keys**: TikTok Research API, BlockCypher, Etherscan, OpenAI (see [Configuration](configuration))
+- **Additional Memory**: +500MB for performance optimization and caching
+- **Network Access**: Outbound HTTPS for blockchain APIs and AI services
 
 ## Installation Steps (Linux, macOS, Windows)
 
@@ -64,7 +74,7 @@ Docker is the easiest way to run SpiderFoot in a portable, isolated environment.
   docker-compose up
   ```
 
-- For production deployments, see [Production Deployment](../docs/PRODUCTION_DEPLOYMENT.md) for advanced configuration, persistent storage, and scaling tips.
+- For production deployments, see [Production Deployment](../docs/PRODUCTION_DEPLOYMENT) for advanced configuration, persistent storage, and scaling tips.
 
 ---
 
@@ -89,8 +99,8 @@ Docker is the easiest way to run SpiderFoot in a portable, isolated environment.
 - If you see missing dependency errors, run `pip install -r requirements.txt` again.
 - For permission errors, try running as administrator or with `sudo` (Linux/macOS).
 - For Docker issues, check container logs with `docker logs <container_id>`.
-- See the [Troubleshooting Guide](troubleshooting.md) for more help.
+- See the [Troubleshooting Guide](troubleshooting) for more help.
 
 ---
 
-Continue to the [Getting Started](getting_started.md) guide to launch your first scan.
+Continue to the [Getting Started](getting_started) guide to launch your first scan.

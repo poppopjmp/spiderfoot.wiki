@@ -27,24 +27,24 @@ For a full list, see the `/correlations` folder in your installation.
 ## Writing and Testing Your Own Rules
 
 - Start with the [template.yaml](../../../../correlations/template.yaml) file.
-- Read the [README](../../../../correlations/README.md) in the `/correlations` directory for a full technical reference.
-- See the [Correlation Engine and Correlation Rules](correlation.md) page for a deep dive on rule structure and advanced features.
+- Read the [README](../../../../correlations/README) in the `/correlations` directory for a full technical reference.
+- See the [Correlation Engine and Correlation Rules](correlation) page for a deep dive on rule structure and advanced features.
 
 ---
 
 ## Visualizing Correlations
 
-- See the [Correlation Analysis Guide](../../workflow/correlation_analysis.md) for practical usage, workflow, and visualization tips.
-- Use the [CTI Reports](cti_reports.md) page to learn how to integrate correlation results into threat intelligence reporting.
+- See the [Correlation Analysis Guide](../../workflow/correlation_analysis) for practical usage, workflow, and visualization tips.
+- Use the [CTI Reports](cti_reports) page to learn how to integrate correlation results into threat intelligence reporting.
 
 ---
 
 ## More Resources
 
-- [Correlation Engine and Correlation Rules](correlation.md)
-- [Correlation Analysis Guide](../../workflow/correlation_analysis.md)
-- [CTI Reports](cti_reports.md)
-- [/correlations/README.md](../../../../correlations/README.md)
+- [Correlation Engine and Correlation Rules](correlation)
+- [Correlation Analysis Guide](../../workflow/correlation_analysis)
+- [CTI Reports](cti_reports)
+- [/correlations/README.md](../../../../correlations/README)
 - [/correlations/template.yaml](../../../../correlations/template.yaml)
 
 ---
