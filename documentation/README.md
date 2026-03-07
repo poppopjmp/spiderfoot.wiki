@@ -31,6 +31,10 @@ SpiderFoot features a modern dark-themed React SPA with real-time scan updates, 
 | Correlations Engine | [Correlations](correlations/correlation) |
 | Module Migration | [Module Migration Guide](MODULE_MIGRATION_GUIDE) |
 | Security | [Security](security) |
+| Async Plugin Guide | [Async Plugin Guide](async_plugin_guide) |
+| AI Structured Outputs | [AI Structured Outputs](ai_structured_outputs) |
+| Streaming Export | [Streaming Export (JSONL/SSE)](streaming_export) |
+| TypeScript SDK | [TypeScript SDK](typescript_sdk) |
 
 ---
 
